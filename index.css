@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&display=swap');
+
+@theme {
+  --font-sans: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-surface: #fbf9f9;
+  --color-on-surface: #313334;
+  --color-primary: #585f64;
+  --color-primary-dim: #4c5458;
+  --color-surface-container-low: #f5f3f3;
+  --color-surface-container-lowest: #ffffff;
+  --color-outline-variant: #b1b2b3;
+  --color-on-surface-variant: #5e5f60;
+  --color-surface-container-high: #e8e8e9;
+  --color-surface-container: #efedee;
+  --color-on-primary: #f1f9fe;
+  --color-secondary-container: #e1e2e4;
+  --color-on-secondary-container: #4f5254;
+  --color-tertiary-container: #d1e4fe;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+}
+
+.tracking-tight-editorial {
+  letter-spacing: -0.02em;
+}
+
+.ghost-border {
+  border-bottom: 1px solid rgba(177, 178, 179, 0.15);
+}
